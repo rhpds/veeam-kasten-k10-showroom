@@ -403,7 +403,7 @@ You can also validate the source of the restored volume by running:
 oc describe pvc {user}-fedora-volume -n kasten-lab-{user}
 ----
 
-You should observe the volume's *_DataSource_* is a `+k10-csi-snap-...+` VolumeSnapshot, confirming the volume was restored from a local snapshot.
+You should observe the PVC was recreated at the time of the restore (check its age), confirming Kasten restored the volume data from the local snapshot.
 ====
 
 == 8. Performing a Remote Restore
